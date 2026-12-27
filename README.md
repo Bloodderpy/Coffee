@@ -31,3 +31,4 @@ Also: back up your saves. I know. Back them up anyway.
 Who's behind it
 
 Coffee is built and maintained by my best friend Federpy, with a lot of help from the people in the Discord who sit through my 3 AM "does this crash on your unit too?" messages. If you want to follow along, break things with us, or just lurk — the link is in the channel description.
+Join Discord https://discord.gg/UdapExHTR
